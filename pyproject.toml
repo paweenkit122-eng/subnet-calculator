@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subnetcalc"
+version = "0.1.0"
+description = "A small IPv4/IPv6 subnet calculator and VLSM planner (CLI + library)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["networking", "subnet", "cidr", "vlsm", "ipv4", "ipv6", "ip-address"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: System :: Networking",
+    "Intended Audience :: Developers",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+subnetcalc = "subnetcalc.cli:main"
+
+[tool.setuptools]
+packages = ["subnetcalc"]
